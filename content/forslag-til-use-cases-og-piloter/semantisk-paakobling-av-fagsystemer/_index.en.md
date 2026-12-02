@@ -5,6 +5,9 @@ linkTitle: Semantisk påkobling av fagsystemer
 weight: 10
 status: New
 # Valid values: New | Early draft | In progress | For QA | Approved | Cancelled
+lastmod: 2026-12-02T02:02:34+01:00
+last_editor: Erik Hagen
+
 ---
 
 *English translation TBD.*
