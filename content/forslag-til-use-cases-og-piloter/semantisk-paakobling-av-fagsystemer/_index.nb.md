@@ -5,7 +5,7 @@ linkTitle: KI-assistert semantisk påkobling av fagsystemer ref. Istats i Italia
 weight: 10
 status: Ny
 # Gyldige verdier: Ny | Tidlig utkast | Pågår | Til QA | Godkjent | Avbrutt
-lastmod: 2026-12-02T02:02:34+01:00
+lastmod: 2026-12-02T02:28:40+01:00
 last_editor: Erik Hagen
 
 ---
