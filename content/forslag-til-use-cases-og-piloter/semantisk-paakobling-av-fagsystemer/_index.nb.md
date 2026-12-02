@@ -1,7 +1,7 @@
 ---
 id: be54a9cb-f3ef-4fc0-85f5-5698d98ffaf5
 title: "Forslag: KI-assistert semantisk påkobling av fagsystemer (inspirert av Istats SIS)"
-linkTitle: KI-assistert semantisk påkobling av fagsystemer ref. Istats i Italia
+linkTitle: Semantisk påkobling av fagsystemer (Istat SIS)
 weight: 10
 status: Ny
 # Gyldige verdier: Ny | Tidlig utkast | Pågår | Til QA | Godkjent | Avbrutt
@@ -14,13 +14,13 @@ Innspill til fase 2 av Pilot 1 og til Pilot 10, basert på vinneren av kategorie
 ## Kort om SIS
 
 - Istat (Italias statistikkbyrå) har utviklet en multi-agent KI-løsning som legger semantikk rundt eksisterende API-er og datasett uten å skrive om legacy-systemene. Istat omtaler den selv som et **pilotprosjekt**.
-- Prinsippet er «AI proposes, standards verify and decide»: spesialiserte agenter foreslår koblinger mellom innkommende data og felles ontologier (Catalogo Nazionale Dati / [schema.gov.it](http://schema.gov.it), DCAT-AP, CPSV-AP, JSON-LD), og et deterministisk valideringslag avgjør hva som slippes gjennom.
+- Prinsippet er «AI proposes, standards verify and decide»: spesialiserte agenter foreslår koblinger mellom innkommende data og felles ontologier (Catalogo Nazionale Dati / [schema.gov.it](https://schema.gov.it), DCAT-AP, CPSV-AP, JSON-LD), og et deterministisk valideringslag avgjør hva som slippes gjennom.
 - Utgangspunkt: ca. 14 500 e-tjenester på den italienske dataplattformen PDND, der over 90 % er syntaktisk korrekte, men uten eksplisitt semantikk.
 - Prosjektet oppgir at løsningen er verifisert på 5 000 reelle tilfeller med 22 forvaltninger, og at integrasjonstiden ble redusert med 70 %. Tallene er prosjektets egne. Vi har ikke funnet offentlig kildekode.
 
 ## Grunnmuren under SIS – det mest overførbare
 
-- **Nasjonal semantikk-katalog** ([schema.gov.it](http://schema.gov.it)) med ontologier, kontrollerte vokabularer og dataskjema. Det er dette «standards» i «standards verify» viser til.
+- **Nasjonal semantikk-katalog** ([schema.gov.it](https://schema.gov.it)) med ontologier, kontrollerte vokabularer og dataskjema. Det er dette «standards» i «standards verify» viser til.
 - **Lavterskel semantisk annotering av API-er**: OpenAPI/JSON Schema merkes med `x-jsonld-type` og `x-jsonld-context` (IETF-utkastet «REST API Linked Data Keywords», registrert i OpenAPI Extension Registry). To felt gjør et vanlig JSON-API løftbart til RDF uten at leverandøren må kunne semantikk. Det finnes en åpen skjemaeditor for dette.
 - **Ontologibasert virtuell tilgang (OBDM)**: Istat har sammen med OBDA Systems beskrevet hvordan SPARQL omskrives til spørringer mot kildene via mappinger, altså en virtuell kunnskapsgraf.
 
@@ -46,7 +46,7 @@ Innspill til fase 2 av Pilot 1 og til Pilot 10, basert på vinneren av kategorie
 
 ## Innvendinger og avgrensninger
 
-- **Valideringen er ikke sterkere enn standardene.** Uten rike ontologier og SHACL-former slipper syntaktisk riktige, men semantisk gale mappinger gjennom. Norge mangler et motstykke til [schema.gov.it](http://schema.gov.it) på ontologinivå. Det kan være den egentlige flaskehalsen, mer enn KI-teknologien.
+- **Valideringen er ikke sterkere enn standardene.** Uten rike ontologier og SHACL-former slipper syntaktisk riktige, men semantisk gale mappinger gjennom. Norge mangler et motstykke til [schema.gov.it](https://schema.gov.it) på ontologinivå. Det kan være den egentlige flaskehalsen, mer enn KI-teknologien.
 - **Persondata om barn og unge.** «Zero-touch»-oversettelse er problematisk når en feilmapping kan få konsekvenser for enkeltpersoner. Menneskelig godkjenning av mappinger bør være et krav. Semantisk oversettelse løser heller ikke spørsmål om hjemmel og taushetsplikt.
 - **Kunnskapsgrunnlaget er tynt.** SIS er en pilot med egenrapporterte tall og uten offentlig kode. Erfaringene må etterprøves før vi bygger på dem.
 - **Leverandørsiden.** Annotering krever at leverandørene (eller et mellomlag) eksponerer og vedlikeholder skjemaene. Kostnadene for å «låse opp» data hos leverandørene løses ikke av semantikk alene.
