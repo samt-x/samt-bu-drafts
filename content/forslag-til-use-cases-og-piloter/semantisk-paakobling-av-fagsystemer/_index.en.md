@@ -5,7 +5,7 @@ linkTitle: Semantic onboarding of line-of-business systems (Istat SIS)
 weight: 10
 status: New
 # Valid values: New | Early draft | In progress | For QA | Approved | Cancelled
-lastmod: 2026-12-02T02:45:53+01:00
+lastmod: 2026-12-02T19:55:13+01:00
 last_editor: Erik Hagen
 
 ---
