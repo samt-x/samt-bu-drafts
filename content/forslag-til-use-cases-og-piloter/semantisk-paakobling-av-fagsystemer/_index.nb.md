@@ -1,7 +1,7 @@
 ---
 id: be54a9cb-f3ef-4fc0-85f5-5698d98ffaf5
 title: "Forslag: KI-assistert semantisk påkobling av fagsystemer (inspirert av Istats SIS)"
-linkTitle: Semantisk påkobling av fagsystemer
+linkTitle: KI-assistert semantisk påkobling av fagsystemer ref. Istats i Italia
 weight: 10
 status: Ny
 # Gyldige verdier: Ny | Tidlig utkast | Pågår | Til QA | Godkjent | Avbrutt
@@ -9,7 +9,6 @@ lastmod: 2026-12-02T02:02:34+01:00
 last_editor: Erik Hagen
 
 ---
-
 Innspill til fase 2 av Pilot 1 og til Pilot 10, basert på vinneren av kategorien *Administrative innovation* i Public Sector Tech Watch Best Cases Award 2026 (SEMIC 2026, Dublin, 30. november 2026): Istats **SIS – Semantic Intelligence Services**.
 
 ## Kort om SIS
