@@ -1,4 +1,5 @@
 ---
+id: fd2c39da-3aa2-4202-8b03-3fb1003cdfbe
 title: "Datasentrisk og kontekstbasert tilgang"
 linkTitle: "05 Datasentrisk og kontekstbasert tilgang"
 weight: 50

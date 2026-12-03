@@ -1,4 +1,5 @@
 ---
+id: 289a2dfb-0193-40f7-a662-456a647db2e9
 title: "Prinsipper"
 linkTitle: "02 Prinsipper"
 description: "Tolv prinsipper for autorisasjon ved deling av data mellom virksomheter."

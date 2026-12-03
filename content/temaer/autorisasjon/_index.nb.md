@@ -1,4 +1,5 @@
 ---
+id: 6ba6d957-f1ce-4f3c-af71-65a6e991646f
 title: "Autorisasjon ved deling av data: sentral forvaltning, lokal beslutning"
 linkTitle: "Autorisasjon"
 description: "Forslag til en lagdelt modell for autorisasjon når fagsystemer, også SaaS, henter data fra offentlige og private datakilder. Altinn forvalter fullmakter, avtaler og samtykker. Datakilden beslutter og håndhever."

@@ -1,4 +1,5 @@
 ---
+id: eb02ce7e-ffa7-4f9a-8e4d-53251d772b88
 title: "Lagmodell, roller og ansvar"
 linkTitle: "03 Lagmodell"
 description: "Seks lag for autorisasjon ved deling av data, hvem som har hvilken rolle, og hvordan ett oppslag går gjennom lagene."
