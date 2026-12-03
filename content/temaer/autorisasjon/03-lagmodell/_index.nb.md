@@ -5,6 +5,9 @@ linkTitle: "03 Lagmodell"
 description: "Seks lag for autorisasjon ved deling av data, hvem som har hvilken rolle, og hvordan ett oppslag går gjennom lagene."
 weight: 30
 status: Tidlig utkast
+lastmod: 2026-12-03T02:59:59+01:00
+last_editor: Erik Hagen
+
 ---
 
 > **Utkast 1, 3. desember 2026.** [V] = kontrollert mot kilde, [A] = antakelse, [G] = gjetning eller hypotese.

@@ -5,6 +5,9 @@ linkTitle: "02 Prinsipper"
 description: "Tolv prinsipper for autorisasjon ved deling av data mellom virksomheter."
 weight: 20
 status: Tidlig utkast
+lastmod: 2026-12-03T02:59:59+01:00
+last_editor: Erik Hagen
+
 ---
 
 > **Utkast 1, 3. desember 2026.** [V] = kontrollert mot kilde, [A] = antakelse, [G] = gjetning eller hypotese.

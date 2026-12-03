@@ -5,6 +5,9 @@ linkTitle: "Autorisasjon"
 description: "Forslag til en lagdelt modell for autorisasjon når fagsystemer, også SaaS, henter data fra offentlige og private datakilder. Altinn forvalter fullmakter, avtaler og samtykker. Datakilden beslutter og håndhever."
 weight: 50
 status: Tidlig utkast
+lastmod: 2026-12-03T02:59:59+01:00
+last_editor: Erik Hagen
+
 ---
 
 > **Utkast 1, 3. desember 2026.** Bygger på Tor Arild Sunnevågs forslag «Altinn som autorisasjonsnav for integrasjoner mot offentlige og private datakilder og SaaS» (rev. 17, 2. desember 2026). Skrevet av Erik Hagen (Digdir) med Claude. Ikke behandlet i noe organ.
